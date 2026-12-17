@@ -1,0 +1,24 @@
+{
+  "years": [
+    3,
+    7
+  ],
+  "alpha": [
+    0,
+    0.5
+  ],
+  "management_caps": [
+    2,
+    3
+  ],
+  "seeds": [
+    11,
+    29,
+    47
+  ],
+  "seconds": 40,
+  "mip_gap": 0.001,
+  "steps": 80000,
+  "temp_start": 25000,
+  "temp_end": 150
+}
