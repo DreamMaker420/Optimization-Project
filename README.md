@@ -37,5 +37,4 @@ python plot_results.py --out reproduce
 - reference.json 和 reference.log 是真实地块A1两年的穷举与MILP对照，保留全样本需求，并只允许A1生产。figures 下的 rotation_waste 和 rotation_discount 分别对应超产滞销与半价出售。日历采用基础实验同一市场规则下利润最高的实际排程。cap_bounds 的上下端采用相同设置的MILP可行利润与求解器上界。
 - 若要在已有完整批次中复查一次，例如 `python run_experiments.py --out reproduce --only y3_a0.5_mfree_milp_0`。仅指定运行重新求解，其他运行从对应记录读取。
 
-组号、成员及仓库地址待小组填写。
 
